@@ -14,13 +14,8 @@
     "11-gaussian-splatting",
     "released-lecture-glossary"
   ],
-  "date": "2026-11-27",
-  "titleOnlyLectures": [
-    {
-      "slug": "09-modern-architecture",
-      "title": "现代GPU入门"
-    }
-  ],
+  "date": "2026-12-04",
+  "titleOnlyLectures": [],
   "lectures": [
     {
       "slug": "01-introduction",
@@ -63,6 +58,11 @@
       "answers": 0
     },
     {
+      "slug": "09-modern-architecture",
+      "slides": 43,
+      "answers": 0
+    },
+    {
       "slug": "10-flash-attention",
       "slides": 62,
       "answers": 0
@@ -73,9 +73,9 @@
       "answers": 0
     }
   ],
-  "slides": 686,
+  "slides": 729,
   "answers": 65,
-  "glossaryTerms": 106,
+  "glossaryTerms": 110,
   "files": [
     {
       "path": "site/.nojekyll",
@@ -322,12 +322,12 @@
       "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
     },
     {
-      "path": "site/assets/index-Bylqt7jZ.css",
-      "sha256": "ca963edc5b35b6f57b6ed18c754df95971fd5bf556221bace5e87b994c1d56b3"
+      "path": "site/assets/index-DPcgPdrS.js",
+      "sha256": "7c5ed6d1bb597d650429316717054e43d0deea920a9914f8ecec7dac441a2f63"
     },
     {
-      "path": "site/assets/index-Do3mmC7H.js",
-      "sha256": "a751ca6ab5e5724ce63292b7b1e09603c591af16977bbda3873585d3e2d58e9a"
+      "path": "site/assets/index-xTEGclMP.css",
+      "sha256": "cfb1c6d07c379cb17eb40e9ef2daf694befe3ce9784f3ae56521aaddde3a3fbd"
     },
     {
       "path": "site/favicon.svg",
@@ -335,55 +335,55 @@
     },
     {
       "path": "site/glossary/index.html",
-      "sha256": "d77db5974dc0e2743d89cc46bd70d69363680db1f6dbfdc6f7b165a2c405fba5"
+      "sha256": "b7b80094a433ff4bf6e05e97672fab849234836bd0f8d9028d7f2a9497002802"
     },
     {
       "path": "site/index.html",
-      "sha256": "05f8ac19442e95a854a93cfe121c9a1fb9e69b549830abfe87c406a074b2e763"
+      "sha256": "e6496b58492bd91a2b6ec35c8416f9936fe2cde8d33031f0c2774f89eb47f462"
     },
     {
       "path": "site/lectures/01-introduction/index.html",
-      "sha256": "3a6e297f6a8033f395ccd3c2b5f4a12431897f230aea35905161a0fbd38417a9"
+      "sha256": "21c2a67f57d9ae864148c807fa63db4aa90ac6e4d4da2b590187f642c70386ee"
     },
     {
       "path": "site/lectures/02-execution-models/index.html",
-      "sha256": "7442d1d33cd3ec2468e504f4907f3adb5e05b58aff4b95b042bcca50310bca69"
+      "sha256": "5842f93fcb0eae77743a778be2e4a8828e2f29365323cef57fe149a444ad0780"
     },
     {
       "path": "site/lectures/03-parallel-design/index.html",
-      "sha256": "71c5caa5e243b3af61a60523ea20e14028b42b4802098e9d965193cc68647a15"
+      "sha256": "fcf5368bcfdb4199a38f97580d8651fa7970666352b2fb0bfd86bf1b3211a9d6"
     },
     {
       "path": "site/lectures/04-memory-synchronization/index.html",
-      "sha256": "48d527a5a8588004046c4b6e6a586a3ce72a998a7098faf90d132dc1be461d69"
+      "sha256": "1bebf0f57bdc2420297f5c4e4e2ff539470a0fdbc2660394a4b584f4b1a5ae71"
     },
     {
       "path": "site/lectures/05-cuda-introduction/index.html",
-      "sha256": "b6e9dbbe7b140ffbad0abe5fc0829ebd4a920226c78a702dbe29cf295ba2cb83"
+      "sha256": "b0ff9720c4ed27ef78ebb40829852aa699ff043da8d75ea1425931a8fbdee8db"
     },
     {
       "path": "site/lectures/06-memory-hierarchy/index.html",
-      "sha256": "64781710e4974896d89700e2349e339491f5f8752c6cab0a41ea7d9338c64e72"
+      "sha256": "79882b5059fd11288d00ea96bea9ab6165e7dca0f18ce9161d3f6d7ded787d1e"
     },
     {
       "path": "site/lectures/07-parallel-primitives/index.html",
-      "sha256": "19341cd5035fc90a09d976aa3f2b37ae1fd9e6e603a1e5c83d4736b5cab8e4be"
+      "sha256": "1b57f36d629c82dae31cfa6249b637ea5e3effe072e8addf45ae69a77b88cf2a"
     },
     {
       "path": "site/lectures/08-dnns-on-gpus/index.html",
-      "sha256": "3542886e8fd788f0c3da25dd1567052ca4881c05872153d8c1524f526532249a"
+      "sha256": "71a2fe35aceabc01272ccd03feecc793af9507d0ee640bcd50a5aa1c6deac348"
     },
     {
       "path": "site/lectures/09-modern-architecture/index.html",
-      "sha256": "8d422a3c16b814e541d37342c86a4354c526412d456f19427c3d052096120cf1"
+      "sha256": "2ecd32953be4da8d08edea74173789b96eea342ae446b3f531512120b3aef629"
     },
     {
       "path": "site/lectures/10-flash-attention/index.html",
-      "sha256": "315be121b2a3e4df631c33a5928e2157e851adda4d77bfe7db630db3d03e7cb7"
+      "sha256": "1be75ce035ae5628a7865a7ab5643b16f33ba229f07b9c8aff40a2a71877c3ca"
     },
     {
       "path": "site/lectures/11-gaussian-splatting/index.html",
-      "sha256": "785c160c4273520e2733b99615e76f7f6b8decbd57c488eccb33f6f5acffcd81"
+      "sha256": "e96ee6866e0a2dc9ce7267dbecd9e96f66684bc60e9664b2136e238a5a2acf41"
     },
     {
       "path": "site/materials/cuda/05_device_query.cu",
@@ -1012,6 +1012,54 @@
     {
       "path": "site/materials/lectures/08/figures/softmax-stages.svg",
       "sha256": "2ea9adf3723369629e5a2a1a6447e8ce35064ab492127629ba2880fda90cb430"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-bandwidth-limit.svg",
+      "sha256": "dada7b6dfebc4d8ea9edc0481f44fb3f706c12248e94b83e84d385acfad87f1b"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-cluster.svg",
+      "sha256": "28f72d08c8cc6ba306e5ceb15dd46dd8a730297a82f4a9f8b9f43bb03f401c0d"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-data-journey.svg",
+      "sha256": "6c0bf5b6f12b7a07e2813fdd47b38889b905e1cfce4710f0cbbc1235d083e42f"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-double-buffer.svg",
+      "sha256": "5715e78fad6004a20f9e4f38ce42a4a2440b78824bb5680380e1ae6a872939ed"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-k-segments.svg",
+      "sha256": "0be327288d8a29154ced439f3f7529a0d30c4a9991a07bc1214ef3152d01ec08"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-matrix-circuits.svg",
+      "sha256": "76fd0d866ce0495df3eef6486ed4482fca02ef7f1fd407a49970321f017d07be"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-persistent.svg",
+      "sha256": "138f2b854f4e6984454d4f42563a8d4d1581490460d9dbe0bf7fde2fa7f8da50"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-register-context.svg",
+      "sha256": "bd9995cef28471eea820af197efb370fb7d8eb3c73bf48c6c839339763b2bb5f"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-slot-handoff.svg",
+      "sha256": "6b4a4924e531d2dfe3334ab040633be79e0322f38f4f8676f5e7ecc161838e96"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-swizzle-idea.svg",
+      "sha256": "3eca1d3fb71d8d945e05b32e06ce4cdc1472bd86859a0038a02fe8e343d7885f"
+    },
+    {
+      "path": "site/materials/lectures/09/figures/gemm-warp-roles.svg",
+      "sha256": "9fcd06c61c26ca0062e6cd48b213eff9e9460de134b960e2dcecac5183aa7146"
+    },
+    {
+      "path": "site/materials/lectures/09/papers/nvidia-volta-tensor-core-operation.png",
+      "sha256": "c76598666d379e5511ca2c581277a6260a1babe878a25c76c7f7fd336648a31d"
     },
     {
       "path": "site/materials/lectures/10/figures/fa1-loop-order.svg",
