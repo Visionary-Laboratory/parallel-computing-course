@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title desc">
+<title id="title">FA1 中同一线程从分数元素转到输出分量</title>
+<desc id="desc">左侧是16行Query乘16行Key得到的分数块，横轴x表示Key。右侧是16行Query乘16个特征的输出块，横轴x表示输出特征。高亮线程x等于3、y等于2，左侧算分数S的第2行第3列，右侧算输出O的第2行第3列。中间经过逐行Softmax和乘V，两个坐标中的列含义不同。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#587767"/></marker>
+<pattern id="grid" x="110" y="88" width="20" height="12" patternUnits="userSpaceOnUse"><path d="M20 0H0V12" fill="none" stroke="#b8cfc1" stroke-width="1"/></pattern></defs>
+<rect width="1120" height="365" rx="12" fill="#f8fbf9"/>
+<g font-family="Microsoft YaHei, Noto Sans SC, sans-serif" fill="#234936">
+<text x="270" y="36" text-anchor="middle" font-size="24" font-weight="700">QKᵀ：每线程一个分数</text>
+<text x="850" y="36" text-anchor="middle" font-size="24" font-weight="700">PV：每线程一个输出分量</text>
+<rect x="110" y="88" width="320" height="192" fill="#e9f2ed" stroke="#8bad98"/><rect x="110" y="88" width="320" height="192" fill="url(#grid)"/>
+<rect x="690" y="88" width="320" height="192" fill="#e9f2ed" stroke="#8bad98"/><rect x="690" y="88" width="320" height="192" fill="url(#grid)"/>
+<rect x="170" y="112" width="20" height="12" fill="#da8d3b" stroke="#9d5b1e"/><rect x="750" y="112" width="20" height="12" fill="#da8d3b" stroke="#9d5b1e"/>
+<text x="270" y="70" text-anchor="middle" font-size="20">x：当前块中 16 个 Key</text>
+<text x="850" y="70" text-anchor="middle" font-size="20">x：16 个输出特征</text>
+<text x="80" y="185" text-anchor="middle" font-size="19">y</text><text x="660" y="185" text-anchor="middle" font-size="19">y</text>
+<text x="270" y="310" text-anchor="middle" font-size="20">S[2,3]：Q 的第 2 行 · K 的第 3 行</text>
+<text x="850" y="310" text-anchor="middle" font-size="20">O[2,3]：第 2 行的第 3 个特征</text>
+<path d="M450 184H637" stroke="#587767" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="545" y="139" text-anchor="middle" font-size="21">逐行 Softmax</text><text x="545" y="167" text-anchor="middle" font-size="21">再乘 V</text>
+<text x="545" y="223" text-anchor="middle" font-size="19" fill="#9d5b1e">同一线程 (3,2)</text>
+<text x="560" y="349" text-anchor="middle" font-size="20">两张块都是 16×16；y 始终表示 Query 行，x 在两个阶段表示不同维度。</text>
+</g></svg>

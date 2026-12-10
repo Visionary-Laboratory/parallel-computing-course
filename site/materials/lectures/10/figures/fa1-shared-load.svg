@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" role="img" aria-labelledby="title desc">
+<title id="title">256 个线程合作把 K 小块搬进 shared memory</title>
+<desc id="desc">左边是 global memory 中 K 的前16行和16个特征，右边是 shared memory 的16乘16数组k。每个格子由一个线程搬运；橙色格子是线程x等于3、y等于2搬运的K第2行第3列，放到k第2行第3列。所有256个线程完成后进行block同步，点积可以读取其他线程搬入的数据。V和Q使用相同的搬运规则。</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a46820"/></marker>
+<pattern id="grid" x="100" y="64" width="20" height="9" patternUnits="userSpaceOnUse"><path d="M20 0H0V9" fill="none" stroke="#94b5a1" stroke-width="1"/></pattern>
+</defs>
+<rect width="1120" height="280" rx="12" fill="#f8fbf9"/>
+<g font-family="Microsoft YaHei, Noto Sans SC, sans-serif" fill="#234936">
+<text x="260" y="32" text-anchor="middle" font-size="23" font-weight="700">Global：K 的当前 16 行</text>
+<text x="860" y="32" text-anchor="middle" font-size="23" font-weight="700">Shared：k[16][16]</text>
+<rect x="100" y="64" width="320" height="144" fill="#e9f2ed" stroke="#8bad98"/>
+<rect x="100" y="64" width="320" height="144" fill="url(#grid)"/>
+<rect x="700" y="64" width="320" height="144" fill="#e9f2ed" stroke="#8bad98"/>
+<rect x="700" y="64" width="320" height="144" fill="url(#grid)"/>
+<rect x="160" y="82" width="20" height="9" fill="#da8d3b" stroke="#9d5b1e"/>
+<rect x="760" y="82" width="20" height="9" fill="#da8d3b" stroke="#9d5b1e"/>
+<text x="260" y="234" text-anchor="middle" font-size="20">每格一个元素 · 共 256 格</text>
+<text x="860" y="234" text-anchor="middle" font-size="20">每线程写一格 · 合作填满</text>
+<path d="M180 86H760" stroke="#a46820" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="443" y="110" width="234" height="78" rx="8" fill="#fff3e1" stroke="#d7ac75"/>
+<text x="560" y="140" text-anchor="middle" font-size="21" font-weight="700">线程 (x=3, y=2)</text>
+<text x="560" y="168" text-anchor="middle" font-size="20">K[2,3] → k[2][3]</text>
+<text x="560" y="267" text-anchor="middle" font-size="20">搬完后 __syncthreads() → 各线程可以读取大家搬入的数据</text>
+</g></svg>
