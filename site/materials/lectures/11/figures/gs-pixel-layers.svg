@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="352" viewBox="0 0 1176 352" preserveAspectRatio="xMinYMin meet" role="img" aria-labelledby="title desc">
+<title id="title">对齐三张透明胶片，观察同一行的 A、B 两格</title>
+<desc id="desc">8 × 8 图像分为四个 tile。A (2, 2) 在左上方，只落在红色 G0 上。B (5, 2) 在右上方，依次落在红、蓝、绿三层上，三层在这一格的不透明度分别是 0.5、0.5 和 0.25。</desc>
+<style>@media (max-aspect-ratio: 3/2) {
+    .top {transform:scale(2);}
+    .bottom {transform:translateY(704px) scale(2) translateX(-586px);}
+    .bottom > text:first-child {display:none;}
+  }</style>
+<defs>
+<clipPath id="frame"><rect width="232" height="232"/></clipPath>
+<pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse"><path d="M29 0H0V29" fill="none" stroke="#91aaa0" stroke-opacity=".65" stroke-width="1.5"/></pattern>
+<radialGradient id="layer0">
+<stop offset="0" stop-color="#c54e45" stop-opacity="0.7076"/>
+<stop offset="0.0625" stop-color="#c54e45" stop-opacity="0.6952"/>
+<stop offset="0.125" stop-color="#c54e45" stop-opacity="0.6595"/>
+<stop offset="0.1875" stop-color="#c54e45" stop-opacity="0.604"/>
+<stop offset="0.25" stop-color="#c54e45" stop-opacity="0.5341"/>
+<stop offset="0.3125" stop-color="#c54e45" stop-opacity="0.4559"/>
+<stop offset="0.375" stop-color="#c54e45" stop-opacity="0.3758"/>
+<stop offset="0.4375" stop-color="#c54e45" stop-opacity="0.299"/>
+<stop offset="0.5" stop-color="#c54e45" stop-opacity="0.2297"/>
+<stop offset="0.5625" stop-color="#c54e45" stop-opacity="0.1704"/>
+<stop offset="0.625" stop-color="#c54e45" stop-opacity="0.122"/>
+<stop offset="0.6875" stop-color="#c54e45" stop-opacity="0.0843"/>
+<stop offset="0.75" stop-color="#c54e45" stop-opacity="0.0563"/>
+<stop offset="0.8125" stop-color="#c54e45" stop-opacity="0.0363"/>
+<stop offset="0.875" stop-color="#c54e45" stop-opacity="0.0226"/>
+<stop offset="0.9375" stop-color="#c54e45" stop-opacity="0.0136"/>
+<stop offset="1" stop-color="#c54e45" stop-opacity="0.0079"/>
+</radialGradient>
+<radialGradient id="layer1">
+<stop offset="0" stop-color="#367dc0" stop-opacity="0.5"/>
+<stop offset="0.0625" stop-color="#367dc0" stop-opacity="0.4913"/>
+<stop offset="0.125" stop-color="#367dc0" stop-opacity="0.4661"/>
+<stop offset="0.1875" stop-color="#367dc0" stop-opacity="0.4268"/>
+<stop offset="0.25" stop-color="#367dc0" stop-opacity="0.3774"/>
+<stop offset="0.3125" stop-color="#367dc0" stop-opacity="0.3222"/>
+<stop offset="0.375" stop-color="#367dc0" stop-opacity="0.2655"/>
+<stop offset="0.4375" stop-color="#367dc0" stop-opacity="0.2113"/>
+<stop offset="0.5" stop-color="#367dc0" stop-opacity="0.1623"/>
+<stop offset="0.5625" stop-color="#367dc0" stop-opacity="0.1204"/>
+<stop offset="0.625" stop-color="#367dc0" stop-opacity="0.0862"/>
+<stop offset="0.6875" stop-color="#367dc0" stop-opacity="0.0596"/>
+<stop offset="0.75" stop-color="#367dc0" stop-opacity="0.0398"/>
+<stop offset="0.8125" stop-color="#367dc0" stop-opacity="0.0256"/>
+<stop offset="0.875" stop-color="#367dc0" stop-opacity="0.0159"/>
+<stop offset="0.9375" stop-color="#367dc0" stop-opacity="0.0096"/>
+<stop offset="1" stop-color="#367dc0" stop-opacity="0.0056"/>
+</radialGradient>
+<radialGradient id="layer2">
+<stop offset="0" stop-color="#2e956b" stop-opacity="0.4438"/>
+<stop offset="0.0625" stop-color="#2e956b" stop-opacity="0.4361"/>
+<stop offset="0.125" stop-color="#2e956b" stop-opacity="0.4137"/>
+<stop offset="0.1875" stop-color="#2e956b" stop-opacity="0.3789"/>
+<stop offset="0.25" stop-color="#2e956b" stop-opacity="0.335"/>
+<stop offset="0.3125" stop-color="#2e956b" stop-opacity="0.286"/>
+<stop offset="0.375" stop-color="#2e956b" stop-opacity="0.2357"/>
+<stop offset="0.4375" stop-color="#2e956b" stop-opacity="0.1876"/>
+<stop offset="0.5" stop-color="#2e956b" stop-opacity="0.1441"/>
+<stop offset="0.5625" stop-color="#2e956b" stop-opacity="0.1069"/>
+<stop offset="0.625" stop-color="#2e956b" stop-opacity="0.0765"/>
+<stop offset="0.6875" stop-color="#2e956b" stop-opacity="0.0529"/>
+<stop offset="0.75" stop-color="#2e956b" stop-opacity="0.0353"/>
+<stop offset="0.8125" stop-color="#2e956b" stop-opacity="0.0228"/>
+<stop offset="0.875" stop-color="#2e956b" stop-opacity="0.0142"/>
+<stop offset="0.9375" stop-color="#2e956b" stop-opacity="0.0085"/>
+<stop offset="1" stop-color="#2e956b" stop-opacity="0.0049"/>
+</radialGradient>
+</defs><rect width="1176" height="352" fill="white"/>
+<g font-family="Arial,Microsoft YaHei,PingFang SC,sans-serif" fill="#1b3c35" text-anchor="middle">
+<g class="top">
+<g transform="translate(41 70)">
+<text x="116" y="-44" font-size="23" font-weight="600" fill="#1b3c35">8 × 8 像素</text>
+<text x="116" y="269" font-size="23" font-weight="600" fill="#1b3c35">A (2, 2)　 B (5, 2)</text>
+<rect width="232" height="232" fill="#f4f8f6"/>
+<rect y="58" width="232" height="29" fill="#fef0c7"/>
+<text x="14.5" y="-9" font-size="18" font-weight="600" fill="#48685d">0</text>
+<text x="-17" y="20.5" font-size="18" font-weight="600" fill="#48685d">0</text>
+<text x="43.5" y="-9" font-size="18" font-weight="600" fill="#48685d">1</text>
+<text x="-17" y="49.5" font-size="18" font-weight="600" fill="#48685d">1</text>
+<text x="72.5" y="-9" font-size="18" font-weight="600" fill="#88490b">2</text>
+<text x="-17" y="78.5" font-size="18" font-weight="600" fill="#88490b">2</text>
+<text x="101.5" y="-9" font-size="18" font-weight="600" fill="#48685d">3</text>
+<text x="-17" y="107.5" font-size="18" font-weight="600" fill="#48685d">3</text>
+<text x="130.5" y="-9" font-size="18" font-weight="600" fill="#48685d">4</text>
+<text x="-17" y="136.5" font-size="18" font-weight="600" fill="#48685d">4</text>
+<text x="159.5" y="-9" font-size="18" font-weight="600" fill="#88490b">5</text>
+<text x="-17" y="165.5" font-size="18" font-weight="600" fill="#48685d">5</text>
+<text x="188.5" y="-9" font-size="18" font-weight="600" fill="#48685d">6</text>
+<text x="-17" y="194.5" font-size="18" font-weight="600" fill="#48685d">6</text>
+<text x="217.5" y="-9" font-size="18" font-weight="600" fill="#48685d">7</text>
+<text x="-17" y="223.5" font-size="18" font-weight="600" fill="#48685d">7</text>
+<text x="249" y="-9" font-size="19" font-weight="600" fill="#1b3c35">x</text>
+<text x="-17" y="255" font-size="19" font-weight="600" fill="#1b3c35">y</text>
+<text x="58" y="36" font-size="19" font-weight="600" fill="#406155">tile 0</text>
+<text x="174" y="36" font-size="19" font-weight="600" fill="#406155">tile 1</text>
+<text x="58" y="198" font-size="19" font-weight="600" fill="#406155">tile 2</text>
+<text x="174" y="198" font-size="19" font-weight="600" fill="#406155">tile 3</text>
+<rect width="232" height="232" fill="url(#grid)" stroke="#849f93" stroke-width="1.5"/>
+<path d="M116 0V232 M0 116H232" fill="none" stroke="#43695b" stroke-width="3"/>
+<rect x="58" y="58" width="29" height="29" fill="none" stroke="#183730" stroke-width="2.7" rx="3"/>
+<text x="72.5" y="80" font-size="21" font-weight="700" fill="#10261f">A</text>
+<rect x="145" y="58" width="29" height="29" fill="none" stroke="#183730" stroke-width="2.7" rx="3"/>
+<text x="159.5" y="80" font-size="21" font-weight="700" fill="#10261f">B</text>
+</g>
+<path d="M303 17V343" stroke="#c6d8cf" stroke-width="2"/>
+<g transform="translate(333 70)">
+<text x="116" y="-29" font-size="25" font-weight="700" fill="#a3362c">G0 红色 · 深度 1</text>
+<text x="116" y="269" font-size="25" font-weight="700" fill="#a3362c">B 处 α = 0.5</text>
+<g clip-path="url(#frame)">
+<ellipse cx="116" cy="72.5" rx="156.60000000000002" ry="39.34526305668827" transform="rotate(0 116 72.5)" fill="url(#layer0)"/>
+</g>
+<rect width="232" height="232" fill="url(#grid)" stroke="#849f93" stroke-width="1.5"/>
+<path d="M116 0V232 M0 116H232" fill="none" stroke="#43695b" stroke-width="3"/>
+<rect x="58" y="58" width="29" height="29" fill="none" stroke="#183730" stroke-width="2.7" rx="3"/>
+<text x="72.5" y="80" font-size="21" font-weight="700" fill="#10261f">A</text>
+<rect x="145" y="58" width="29" height="29" fill="none" stroke="#183730" stroke-width="2.7" rx="3"/>
+<text x="159.5" y="80" font-size="21" font-weight="700" fill="#10261f">B</text>
+</g>
+</g><g class="bottom">
+<text x="596" y="195" font-size="35" font-weight="600" fill="#4b7464">→</text>
+<g transform="translate(626 70)">
+<text x="116" y="-29" font-size="25" font-weight="700" fill="#225e9c">G1 蓝色 · 深度 2</text>
+<text x="116" y="269" font-size="25" font-weight="700" fill="#225e9c">B 处 α = 0.5</text>
+<g clip-path="url(#frame)">
+<ellipse cx="159.5" cy="72.5" rx="39.539561833687536" ry="39.150000000000006" transform="rotate(-45 159.5 72.5)" fill="url(#layer1)"/>
+</g>
+<rect width="232" height="232" fill="url(#grid)" stroke="#849f93" stroke-width="1.5"/>
+<path d="M116 0V232 M0 116H232" fill="none" stroke="#43695b" stroke-width="3"/>
+<rect x="58" y="58" width="29" height="29" fill="none" stroke="#183730" stroke-width="2.7" rx="3"/>
+<text x="72.5" y="80" font-size="21" font-weight="700" fill="#10261f">A</text>
+<rect x="145" y="58" width="29" height="29" fill="none" stroke="#183730" stroke-width="2.7" rx="3"/>
+<text x="159.5" y="80" font-size="21" font-weight="700" fill="#10261f">B</text>
+</g>
+<text x="889" y="195" font-size="35" font-weight="600" fill="#4b7464">→</text>
+<g transform="translate(919 70)">
+<text x="116" y="-29" font-size="25" font-weight="700" fill="#0e714c">G2 绿色 · 深度 3</text>
+<text x="116" y="269" font-size="25" font-weight="700" fill="#0e714c">B 处 α = 0.25</text>
+<g clip-path="url(#frame)">
+<ellipse cx="159.5" cy="116" rx="121.80000000000001" ry="39.34526305668828" transform="rotate(90 159.5 116)" fill="url(#layer2)"/>
+</g>
+<rect width="232" height="232" fill="url(#grid)" stroke="#849f93" stroke-width="1.5"/>
+<path d="M116 0V232 M0 116H232" fill="none" stroke="#43695b" stroke-width="3"/>
+<rect x="58" y="58" width="29" height="29" fill="none" stroke="#183730" stroke-width="2.7" rx="3"/>
+<text x="72.5" y="80" font-size="21" font-weight="700" fill="#10261f">A</text>
+<rect x="145" y="58" width="29" height="29" fill="none" stroke="#183730" stroke-width="2.7" rx="3"/>
+<text x="159.5" y="80" font-size="21" font-weight="700" fill="#10261f">B</text>
+</g>
+</g></g></svg>

@@ -14,7 +14,7 @@
     "11-gaussian-splatting",
     "released-lecture-glossary"
   ],
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "titleOnlyLectures": [],
   "lectures": [
     {
@@ -69,11 +69,11 @@
     },
     {
       "slug": "11-gaussian-splatting",
-      "slides": 68,
+      "slides": 79,
       "answers": 0
     }
   ],
-  "slides": 741,
+  "slides": 752,
   "answers": 65,
   "glossaryTerms": 110,
   "files": [
@@ -322,12 +322,12 @@
       "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
     },
     {
-      "path": "site/assets/index-D8kErR2E.js",
-      "sha256": "c0f4a90e94b7ea71e9f69c91d519d19b4a71209fdef5831f867e6586bd26edcb"
+      "path": "site/assets/index-BPb7l_9y.js",
+      "sha256": "1101191922e9bda014a7a2b06d26ba68a61cc1e3dc3cbf053cbe9a5bd058a5a1"
     },
     {
-      "path": "site/assets/index-xTEGclMP.css",
-      "sha256": "cfb1c6d07c379cb17eb40e9ef2daf694befe3ce9784f3ae56521aaddde3a3fbd"
+      "path": "site/assets/index-CY--b9Hb.css",
+      "sha256": "ca601444b27ad3d5778efb9fcdb3d6d8818a8ea0ea5e03bb485f1df92e94a84b"
     },
     {
       "path": "site/favicon.svg",
@@ -335,55 +335,55 @@
     },
     {
       "path": "site/glossary/index.html",
-      "sha256": "4fb2f12d259a97b4e62214cb9312b86f731fd491885f7d10d2aa56e24122b990"
+      "sha256": "2037f49a558cb8b44a1a8dfa432277d3636dc762d2ed5d61591ead4841f8edff"
     },
     {
       "path": "site/index.html",
-      "sha256": "e062dd22ac5d9faba6d067febe4316c892d62e242e4e2da721252185cef6cd5f"
+      "sha256": "6659b982d629b4aad94ad6a9b4970e4b8efea011f98c313680ea62ac8dd5516e"
     },
     {
       "path": "site/lectures/01-introduction/index.html",
-      "sha256": "f6dae652e0b7004f002ce9c491ac780f0eb0b719d0908cc9b098f17f71267bdd"
+      "sha256": "c8a095c87f9fd804902139aca25397958daeffad8fbcc64e91b254d60398376e"
     },
     {
       "path": "site/lectures/02-execution-models/index.html",
-      "sha256": "578339b7013e1ecfcfa943c92606399cf0190f9dd3384a31c7c5df1f5ee23a9c"
+      "sha256": "0cf9eb2ce59d11b7c04762aee7a83e096acd9f4612c656f6d1895fcee8488557"
     },
     {
       "path": "site/lectures/03-parallel-design/index.html",
-      "sha256": "09e1c232446f7709d016423dd4a153245473fa2379858464bedbe32667cf00b8"
+      "sha256": "3daba4dc706a91f91e3fc0403f6b66b5f859aa77ff77d788296b2b84e4264527"
     },
     {
       "path": "site/lectures/04-memory-synchronization/index.html",
-      "sha256": "95dfc7d0f5f0ed46802f62f569fd5516b07cb23462664dd765aef9d3f7fd12a7"
+      "sha256": "16630ec2514cfd31fd93b902281564fbc9861c6da52c76f5a32bcb8dc54e38ed"
     },
     {
       "path": "site/lectures/05-cuda-introduction/index.html",
-      "sha256": "29c4caf2dbe3698f3641c6b78dcc97adf081d9483ced2748df96f9bde4f6adb2"
+      "sha256": "2f5a030261d6081aa651dbdc88426e9a05c31f904b90e5fe6376f8bcdf41d452"
     },
     {
       "path": "site/lectures/06-memory-hierarchy/index.html",
-      "sha256": "2d9afdb6bf85da6daf0ed6ae9c2e1a0204fb54ee76f2ea776b86eeb65c0aea1b"
+      "sha256": "2a5b125c1cef86cde38bbcd6be7abd1286185428523c60b1dcd50e0e1ec20f11"
     },
     {
       "path": "site/lectures/07-parallel-primitives/index.html",
-      "sha256": "75a609c7056eb738edeaef560c74f43ff616cfe6aa13e43c2c7e1ebddb550df8"
+      "sha256": "4f8f2893fb2ad0dcaa290da624ff25ca5b6e88e0f9c9d8ee659efd6b5af1364b"
     },
     {
       "path": "site/lectures/08-dnns-on-gpus/index.html",
-      "sha256": "5628c6c6efdfb20947c052f62e63d5520534b2d8033dad2095deec2b65abf944"
+      "sha256": "2e7c04ff8462889bcaea2f491d6f62a5f8c07a485d9137fdf25e91d7002042a1"
     },
     {
       "path": "site/lectures/09-modern-architecture/index.html",
-      "sha256": "4d4acf1b4e9abfc2345b972150e1431d922f7dbeea1a54fb97e20b7bcfbcfd6f"
+      "sha256": "31d2413edc66e68d5715f5066a81045928401b59a5711c688fe5a4dab5676a32"
     },
     {
       "path": "site/lectures/10-flash-attention/index.html",
-      "sha256": "ed090548978c55c580f7ae402a63db95b19ac7737d901fe92d7e54ce0d2303ee"
+      "sha256": "85943a551811929a4af705fd24b2784f02b3736d191ee7c17107f12b3a375b50"
     },
     {
       "path": "site/lectures/11-gaussian-splatting/index.html",
-      "sha256": "9276a79255e399d587058dee735da7771bd7dec1220ad8c1ae4b3a00704f1df1"
+      "sha256": "9e67693c41ad31669788cdee3a9ea46d227d49f4815c63e9d7823d2b250ff72a"
     },
     {
       "path": "site/materials/cuda/05_device_query.cu",
@@ -1094,8 +1094,24 @@
       "sha256": "b4d9422ac601ebf3e0c89d842714eb76b77fd961e866d290333ff415c9e975e0"
     },
     {
+      "path": "site/materials/lectures/11/figures/gs-bike-projection.svg",
+      "sha256": "69eb76cb0bd34000309675c4dd9cde1edaa00b0c6cbfc282ee45334888705d54"
+    },
+    {
+      "path": "site/materials/lectures/11/figures/gs-cuda-ranges.svg",
+      "sha256": "328b1ccc3e81a469f863557171f0fd6e087616070cf48de7f42ae0b2ac857931"
+    },
+    {
+      "path": "site/materials/lectures/11/figures/gs-cuda-shared.svg",
+      "sha256": "3b314b8d2d385169bece481f48e7e8444a83cd431db236dc154257cfc86d8299"
+    },
+    {
       "path": "site/materials/lectures/11/figures/gs-example-flow.svg",
       "sha256": "98d6a03a88029ff49f664fee8ae461b4c7c1e3d87acd10447b824036a66e15e1"
+    },
+    {
+      "path": "site/materials/lectures/11/figures/gs-pixel-layers.svg",
+      "sha256": "e7caf25b63a5534e3b1ae2c087fcf52df8c5a8af0682c14da27297b0e6d42028"
     },
     {
       "path": "site/materials/lectures/11/figures/gs-render-frames.svg",
@@ -1162,16 +1178,8 @@
       "sha256": "1de48b03bfce3674e2f7c34a16fefa68edec383464d445db65d8047571a903b2"
     },
     {
-      "path": "site/materials/lectures/14/figures/gaussian-scene.svg",
-      "sha256": "1a23e1a900de797f60a104290d732d02506737b3f57b7b421fa7ae1425ff7099"
-    },
-    {
       "path": "site/materials/lectures/14/figures/grendel-load.svg",
       "sha256": "e2b872580e1e328dde7651a348b077f499063a1186dd556e1ad60dadf649f00d"
-    },
-    {
-      "path": "site/materials/lectures/14/figures/gs-backward.svg",
-      "sha256": "9a031e23fb946fe3fd7838dec5e5c133bb5d5193958dd4a85d83df5d4010c3a6"
     },
     {
       "path": "site/materials/lectures/14/figures/gs-densification.svg",

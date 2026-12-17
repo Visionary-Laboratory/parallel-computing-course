@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="368" viewBox="0 0 1120 368" role="img" aria-labelledby="title desc">
+<title id="title">一个线程搬入 G1 的参数，多个线程读取后得到不同的 α</title>
+<desc id="desc">tile 1 的前三个线程各搬一条记录到共享内存。同步以后，以 G1 为例，像素 5,2 的线程得到 alpha 0.5，像素 6,2 的线程得到 alpha 约 0.043。每个有效像素还会按顺序读取 G0 和 G2。</desc>
+<defs><marker id="end" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="4"><path d="M0 0L8 4L0 8Z" fill="#236ca0"/></marker></defs>
+<rect width="1120" height="368" rx="16" fill="#f6f9f8"/>
+<g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle" font-size="23" fill="#20372f">
+<g font-weight="600"><text x="139" y="45">① 合作加载</text><text x="438" y="45">② 共享内存</text><text x="884" y="45">③ 每个像素独立计算</text></g>
+<g stroke-width="2">
+<g fill="#fbece7" stroke="#d99b92"><rect x="36" y="75" width="206" height="60" rx="9"/><rect x="303" y="75" width="270" height="60" rx="9"/></g>
+<g fill="#e3f0fc" stroke="#236ca0"><rect x="36" y="155" width="206" height="60" rx="9"/><rect x="303" y="155" width="270" height="60" rx="9"/></g>
+<g fill="#ddf0e7" stroke="#8abfa8"><rect x="36" y="235" width="206" height="60" rx="9"/><rect x="303" y="235" width="270" height="60" rx="9"/></g>
+<g fill="#fff" stroke="#8cb4d6"><rect x="683" y="77" width="400" height="92" rx="10"/><rect x="683" y="202" width="400" height="92" rx="10"/></g>
+</g>
+<path d="M250 105H294 M250 185H294 M250 265H294 M580 185H610Q625 185 625 170V136Q625 122 640 122H673 M610 185Q625 185 625 200V235Q625 249 640 249H673" fill="none" stroke="#236ca0" stroke-width="3" marker-end="url(#end)"/>
+<path d="M273 98L281 105L273 112 M273 178L281 185L273 192 M273 258L281 265L273 272 M655 115L663 122L655 129" transform="translate(11 0)" fill="none" stroke="#236ca0" stroke-width="3"/>
+<g fill="#924037"><text x="139" y="113">线程 0 取 G0</text><text x="438" y="113">G0 的投影参数</text></g>
+<g fill="#1b5886" font-weight="600"><text x="139" y="193">线程 1 取 G1</text><text x="438" y="193">G1 的投影参数</text></g>
+<g fill="#16674c"><text x="139" y="273">线程 2 取 G2</text><text x="438" y="273">G2 的投影参数</text></g>
+<text x="883" y="112">像素 (5, 2) 在蓝色中心</text><text x="883" y="148" fill="#1b5886" font-weight="600">α = 0.5</text>
+<text x="883" y="237">像素 (6, 2) 向右偏了 1 格</text><text x="883" y="273" fill="#1b5886" font-weight="600">α ≈ 0.043</text>
+<text x="560" y="341" font-size="21" fill="#405d54">图中只画出 G1 的复用。同步后，各像素线程依次读取 G0、G1、G2，分别更新自己的 C 和 T。</text>
+</g>
+</svg>

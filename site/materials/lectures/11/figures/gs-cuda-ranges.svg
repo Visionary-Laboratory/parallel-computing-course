@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="322" viewBox="0 0 1120 322" role="img" aria-labelledby="title desc">
+<title id="title">五条排好序的记录如何划分成四个 tile 的区间</title>
+<desc id="desc">从左到右的 tile 编号为 0、1、1、1、3。区间左闭右开，tile 1 只读取位置 1、2、3 的高斯 G0、G1、G2，位置 4 已属于 tile 3。没有记录的 tile 2 保持空区间。</desc>
+<rect width="1120" height="322" rx="15" fill="#f6f9f8"/>
+<g font-family="Segoe UI,Microsoft YaHei,sans-serif" text-anchor="middle" fill="#20372f" font-size="24">
+<rect x="364" y="55" width="534" height="142" rx="8" fill="#d7eee5"/>
+<g fill="#e4eaea"><rect x="186" y="55" width="170" height="142" rx="8"/><rect x="906" y="55" width="170" height="142" rx="8"/></g>
+<g text-anchor="end" font-size="21" fill="#405d54"><text x="154" y="37">记录位置 i</text><text x="154" y="101">tile 编号</text><text x="154" y="169">高斯 ID</text></g>
+<path d="M186 125H1076 M542 55V197 M720 55V197" stroke="#fff" stroke-width="3"/>
+<g font-weight="600">
+<text x="271" y="37">0</text><text x="453" y="37">1</text><text x="631" y="37">2</text><text x="809" y="37">3</text><text x="991" y="37">4</text>
+<text x="271" y="101">0</text><text x="453" y="101">1</text><text x="631" y="101">1</text><text x="809" y="101">1</text><text x="991" y="101">3</text>
+<text x="271" y="169" fill="#a7342c">G0</text><text x="453" y="169" fill="#a7342c">G0</text><text x="631" y="169" fill="#205897">G1</text><text x="809" y="169" fill="#13674e">G2</text><text x="991" y="169" fill="#13674e">G2</text>
+</g>
+<path d="M360 28V228H902V28" fill="none" stroke="#146d57" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="360" cy="28" r="5" fill="#146d57"/><circle cx="902" cy="28" r="5" fill="#146d57"/>
+<rect x="499" y="207" width="264" height="44" rx="10" fill="#146d57"/>
+<text x="631" y="237" fill="#fff" font-weight="600">tile 1 读取 [1, 4)</text>
+<g font-size="22"><text x="271" y="237">tile 0  [0, 1)</text><text x="991" y="237">tile 3  [4, 5)</text>
+<text x="631" y="294" fill="#405d54">tile 2 没有记录，区间为 [0, 0)</text></g>
+</g>
+</svg>

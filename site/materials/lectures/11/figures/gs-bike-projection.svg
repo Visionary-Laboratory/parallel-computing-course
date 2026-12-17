@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="358" viewBox="0 0 1320 358" preserveAspectRatio="xMinYMin meet" role="img" aria-labelledby="title desc">
+  <title id="title">自行车的斜管怎样从几个点变成一条连续的色带</title>
+  <desc id="desc">放大自行车上的红色斜管。四个孤立的点之间留有空隙。以其中一个点为中心，把三维高斯沿管子方向拉长。多个高斯投到屏幕上，中心浓、边缘淡的椭圆色斑互相重叠，连成一段车管。</desc>
+  <style>
+    @media (max-aspect-ratio: 3/2) {
+      #bike { transform: translateY(80px) scale(1.43); }
+      #caption { transform: translate(-36px, 40px) scale(1.59); }
+      .points { transform: translate(990px,255px) scale(2.08) translate(-606px,-144px); }
+      .volume { transform: translate(330px,950px) scale(2.08) translate(-894px,-144px); }
+      .screen { transform: translate(990px,950px) scale(2.08) translate(-1182px,-144px); }
+      .connector { display:none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="rim" x2=".38" y2="1">
+      <stop stop-color="#19292e"/><stop offset=".47" stop-color="#4d5a5c"/><stop offset="1" stop-color="#101c22"/>
+    </linearGradient>
+    <linearGradient id="alloy" x2=".24" y2="1">
+      <stop stop-color="#536064"/><stop offset=".36" stop-color="#d2dad9"/><stop offset=".55" stop-color="#9ca9ab"/><stop offset="1" stop-color="#526368"/>
+    </linearGradient>
+    <linearGradient id="paint" x1=".2" y1="0" x2=".65" y2="1">
+      <stop stop-color="#ff6440"/><stop offset=".44" stop-color="#eb4227"/><stop offset=".83" stop-color="#ca2c1e"/><stop offset="1" stop-color="#941e16"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b5271a"/><stop offset=".18" stop-color="#ff7654"/><stop offset=".46" stop-color="#f05337"/>
+      <stop offset=".83" stop-color="#cb2c1a"/><stop offset="1" stop-color="#992718"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#24413d" stop-opacity=".19"/><stop offset="1" stop-color="#24413d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cloud">
+      <stop stop-color="#dc331a" stop-opacity=".98"/><stop offset=".26" stop-color="#e63720" stop-opacity=".74"/>
+      <stop offset=".52" stop-color="#f2502a" stop-opacity=".35"/><stop offset=".8" stop-color="#fc6e48" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#fc6e48" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sheet" cx=".45" cy=".35" r=".8">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#eef4f2"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.2" fill="#a8bfb9" opacity=".55"/>
+    </pattern>
+    <pattern id="pixels" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0H16" fill="none" stroke="#a6bcb5" stroke-width="1.3" opacity=".55"/>
+    </pattern>
+    <clipPath id="crop"><rect x="-120" y="-116" width="240" height="232" rx="16"/></clipPath>
+    <g id="spokes" fill="none" stroke="#829495" stroke-width=".9">
+      <path d="M-74 0L74 0M0-74V74M-52.33-52.33L52.33 52.33M-52.33 52.33L52.33-52.33"/>
+    </g>
+    <g id="wheel">
+      <circle r="82" fill="none" stroke="url(#rim)" stroke-width="12"/>
+      <circle r="86.1" fill="none" stroke="#5e696c" stroke-width="1.6"/>
+      <circle r="79" fill="none" stroke="#bd9568" stroke-width="3.4"/>
+      <circle r="75" fill="none" stroke="#38484d" stroke-width="5"/>
+      <circle r="73.4" fill="none" stroke="#94a1a1" stroke-width="1.4"/>
+      <use href="#spokes"/><use href="#spokes" transform="rotate(15)"/><use href="#spokes" transform="rotate(30)"/>
+      <path d="M-71-40 A82 82 0 0 1 -37-73 M71 40A82 82 0 0 1 37 73" stroke="#cdd8d4" stroke-width="1.8" stroke-dasharray="4 2" fill="none"/>
+      <circle r="10" fill="url(#alloy)" stroke="#495b5e" stroke-width="2"/>
+      <circle r="5" fill="#263c40"/>
+    </g>
+    <g id="sample">
+      <circle r="10.5" fill="#ffb39b" opacity=".35"/>
+      <circle r="6.5" fill="#d73c24" stroke="#ac301f" stroke-width="1.2"/>
+      <circle cx="-1.7" cy="-2" r="2.2" fill="#ff957b"/>
+    </g>
+    <g id="centers">
+      <use href="#sample" x="-108"/><use href="#sample" x="-36"/><use href="#sample" x="36"/><use href="#sample" x="108"/>
+    </g>
+    <g id="splat"><ellipse rx="119" ry="44" fill="url(#cloud)"/></g>
+    <g id="arrow"><path d="M-13 0H12M2-10L12 0 2 10" fill="none" stroke="#30775d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </defs>
+  <rect width="1320" height="358" fill="#fff"/>
+  <!-- Side elevation. The magnified tube runs from the crank to the head tube. -->
+  <g id="bike" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="232" cy="295" rx="227" ry="12" fill="url(#shadow)"/>
+    <ellipse cx="110" cy="294" rx="72" ry="5" fill="url(#shadow)"/>
+    <ellipse cx="360" cy="294" rx="72" ry="5" fill="url(#shadow)"/>
+    <use href="#wheel" x="110" y="206"/><use href="#wheel" x="360" y="206"/>
+    <path d="M218 218L194 185M183 185H206" fill="none" stroke="#394a4d" stroke-width="7"/>
+    <path d="M183 54L198 107M297 48L311 90" stroke="#35464a" stroke-width="10"/>
+    <path d="M183 62L192 94M295 49L303 72" stroke="#879b99" stroke-width="2"/>
+    <path d="M160 50L181 58L204 47" fill="none" stroke="#697b78" stroke-width="2.7"/>
+    <path d="M144 40Q144 34 155 35L181 39L217 40Q226 41 223 46L186 50Q165 57 150 50Z" fill="url(#rim)"/>
+    <path d="M153 38L180 42L211 43" stroke="#788688" stroke-width="1.5" fill="none"/>
+    <path d="M345 50C362 83 308 69 337 135M335 54C344 124 270 59 237 92" stroke="#536166" stroke-width="1.9" fill="none"/>
+    <path d="M298 51L331 36L353 40Q378 46 366 69Q360 81 340 80" stroke="#263638" stroke-width="9" fill="none"/>
+    <path d="M298 48L331 34L353 38" stroke="#79858a" stroke-width="2.5" fill="none"/>
+    <path d="M356 39L366 35L367 51L359 60Z" fill="#243133"/>
+    <path d="M322 118Q337 175 360 206" stroke="url(#paint)" stroke-width="10" fill="none"/>
+    <path d="M321 121Q334 169 357 204" stroke="#ff8565" stroke-width="2" fill="none"/>
+    <path d="M198 99L110 206L218 218" stroke="url(#paint)" stroke-width="7" fill="none"/>
+    <path d="M216 218L195 97L310 86L323 122" stroke="url(#paint)" stroke-width="13" fill="none"/>
+    <path d="M194 96L308 84" fill="none" stroke="#ff9270" stroke-width="2.5"/>
+    <g transform="translate(218 218) rotate(-43.3)">
+      <rect x="-3" y="-9" width="151" height="18" rx="6" fill="url(#tube)"/>
+      <path d="M26-9H33L30 9H23ZM38-9H41L38 9H35Z" fill="white" opacity=".85"/>
+    </g>
+    <path d="M319 124L306 80M198 101L194 87" stroke="url(#paint)" stroke-width="15"/>
+    <path d="M297 78L313 73M188 86L201 83" stroke="#293939" stroke-width="5"/>
+    <circle cx="110" cy="206" r="13" fill="url(#alloy)" stroke="#354548" stroke-width="3"/>
+    <circle cx="110" cy="206" r="5" fill="#25393e"/>
+    <path d="M110 192L218 195A23 23 0 1 1 215 241L108 220A14 14 0 0 1 110 192Z" fill="none" stroke="#344345" stroke-width="3"/>
+    <circle cx="218" cy="218" r="19" stroke="#2b3d40" stroke-width="6" fill="#fff"/>
+    <path d="M204 207L232 229M206 232L230 204" stroke="#536164" stroke-width="5"/>
+    <circle cx="218" cy="218" r="8" fill="#283e43"/>
+    <path d="M218 218L242 252M230 253H254" stroke="#233638" stroke-width="8"/>
+    <path d="M234 252H251" stroke="#b6bdba" stroke-width="2"/>
+    <circle cx="360" cy="206" r="5" fill="#27393d"/>
+    <path d="M297 150L413 48H480" fill="none" stroke="#fff" stroke-width="6"/>
+    <path d="M297 150L413 48H480" fill="none" stroke="#216e57" stroke-width="2.5" stroke-dasharray="7 6"/>
+    <circle cx="270" cy="169" r="33" fill="none" stroke="white" stroke-width="8"/>
+    <circle cx="270" cy="169" r="33" fill="none" stroke="#16644c" stroke-width="3.5"/>
+  </g>
+  <!-- Identical centers in the three views. The ellipsoid curves are level sets. -->
+  <g class="points"><g transform="translate(606 144)">
+    <rect x="-120" y="-116" width="240" height="232" rx="16" fill="url(#sheet)"/>
+    <rect x="-120" y="-116" width="240" height="232" rx="16" fill="url(#dots)" stroke="#c5d8d2" stroke-width="2"/>
+    <g transform="rotate(-43.3)">
+      <path d="M-135 0H135" stroke="#b57560" stroke-width="2" stroke-dasharray="5 6"/>
+      <use href="#centers"/>
+    </g>
+  </g></g>
+  <use class="connector" href="#arrow" x="750" y="144"/>
+  <g class="volume"><g transform="translate(894 144)">
+    <rect x="-120" y="-116" width="240" height="232" rx="16" fill="url(#sheet)"/>
+    <rect x="-120" y="-116" width="240" height="232" rx="16" fill="url(#dots)" stroke="#c5d8d2" stroke-width="2"/>
+    <g transform="rotate(-43.3)">
+      <use href="#centers" opacity=".28"/>
+      <g transform="translate(-36)">
+        <ellipse rx="99" ry="48" fill="url(#cloud)"/>
+        <g fill="none" stroke="#bb462b" stroke-width="1.7">
+          <ellipse rx="84" ry="38"/>
+          <ellipse rx="84" ry="15" opacity=".7"/>
+          <ellipse rx="13" ry="38" opacity=".8"/>
+          <ellipse cx="-42" rx="11" ry="32.8" opacity=".65"/>
+          <ellipse cx="42" rx="11" ry="32.8" opacity=".65"/>
+          <ellipse rx="56" ry="25" opacity=".55"/>
+        </g>
+        <path d="M-96 0H96 M0-48V48" stroke="#793027" stroke-width="1.8" stroke-dasharray="5 4"/>
+        <circle r="5.8" fill="#8a241b" stroke="white" stroke-width="2.4"/>
+      </g>
+    </g>
+  </g></g>
+  <use class="connector" href="#arrow" x="1038" y="144"/>
+  <g class="screen"><g transform="translate(1182 144)">
+    <rect x="-120" y="-116" width="240" height="232" rx="16" fill="url(#sheet)"/>
+    <g clip-path="url(#crop)">
+      <g transform="rotate(-43.3)">
+        <use href="#splat" x="-108"/><use href="#splat" x="-36"/><use href="#splat" x="36"/><use href="#splat" x="108"/>
+        <ellipse cx="-36" rx="79" ry="29" fill="none" stroke="#9e2919" stroke-width="2" stroke-dasharray="6 4"/>
+        <g fill="#a22919" stroke="white" stroke-width="2">
+          <circle cx="-108" r="4"/><circle cx="-36" r="4"/><circle cx="36" r="4"/><circle cx="108" r="4"/>
+        </g>
+      </g>
+    </g>
+    <rect x="-120" y="-116" width="240" height="232" rx="16" fill="url(#pixels)" stroke="#c5d8d2" stroke-width="2"/>
+  </g></g>
+  <g font-family="Microsoft YaHei,PingFang SC,Arial,sans-serif" text-anchor="middle" fill="#173e34" font-weight="700" font-size="25">
+    <text id="caption" x="229" y="337">放大车架上的红色斜管</text>
+    <text class="points" x="606" y="300">稀疏点云</text>
+    <text class="volume" x="894" y="300">三维高斯</text>
+    <text class="screen" x="1182" y="300">屏幕上的投影</text>
+    <g fill="#395b51" font-size="22" font-weight="500">
+      <text class="points" x="606" y="337">点与点之间有空隙</text>
+      <text class="volume" x="894" y="337">沿车管方向拉长</text>
+      <text class="screen" x="1182" y="337">椭圆色斑重叠成一片</text>
+    </g>
+  </g>
+</svg>
