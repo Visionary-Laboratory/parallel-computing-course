@@ -14,7 +14,7 @@
     "11-gaussian-splatting",
     "released-lecture-glossary"
   ],
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "titleOnlyLectures": [],
   "lectures": [
     {
@@ -69,11 +69,11 @@
     },
     {
       "slug": "11-gaussian-splatting",
-      "slides": 79,
+      "slides": 80,
       "answers": 0
     }
   ],
-  "slides": 752,
+  "slides": 753,
   "answers": 65,
   "glossaryTerms": 110,
   "files": [
@@ -322,12 +322,12 @@
       "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
     },
     {
-      "path": "site/assets/index-BPb7l_9y.js",
-      "sha256": "1101191922e9bda014a7a2b06d26ba68a61cc1e3dc3cbf053cbe9a5bd058a5a1"
+      "path": "site/assets/index-dOFmQ60v.css",
+      "sha256": "74a9a65defe5854a5d1e873509049c223dd13ea7c6b749f6ea18149cb55a28fe"
     },
     {
-      "path": "site/assets/index-CY--b9Hb.css",
-      "sha256": "ca601444b27ad3d5778efb9fcdb3d6d8818a8ea0ea5e03bb485f1df92e94a84b"
+      "path": "site/assets/index-urG3mbOp.js",
+      "sha256": "2ff5c42138e751763efe1127cfa7bc1426b93babde0d549ee44c8269680b6499"
     },
     {
       "path": "site/favicon.svg",
@@ -335,55 +335,55 @@
     },
     {
       "path": "site/glossary/index.html",
-      "sha256": "2037f49a558cb8b44a1a8dfa432277d3636dc762d2ed5d61591ead4841f8edff"
+      "sha256": "15ee63adcefd54f1efdac868b08b4ed497eed069477bbf6dfe46d3368633fa97"
     },
     {
       "path": "site/index.html",
-      "sha256": "6659b982d629b4aad94ad6a9b4970e4b8efea011f98c313680ea62ac8dd5516e"
+      "sha256": "abc109169d8f12bf98d0d9a1b803329de851b74b743f8c707e1fe277f9d7338a"
     },
     {
       "path": "site/lectures/01-introduction/index.html",
-      "sha256": "c8a095c87f9fd804902139aca25397958daeffad8fbcc64e91b254d60398376e"
+      "sha256": "7d9c85e497d777914d38f8c9cb9a6bacf9e66d6d5c9bf49ec6afbca21d0489f3"
     },
     {
       "path": "site/lectures/02-execution-models/index.html",
-      "sha256": "0cf9eb2ce59d11b7c04762aee7a83e096acd9f4612c656f6d1895fcee8488557"
+      "sha256": "d1cbf86744ebae52a4fce6d0a5641d96b36956024b53fb501b061a852dd79083"
     },
     {
       "path": "site/lectures/03-parallel-design/index.html",
-      "sha256": "3daba4dc706a91f91e3fc0403f6b66b5f859aa77ff77d788296b2b84e4264527"
+      "sha256": "dde0afb866cfc5b6d6f2585ff3c13ff0c3be68433c4faf3b5e0d3872e4cc9560"
     },
     {
       "path": "site/lectures/04-memory-synchronization/index.html",
-      "sha256": "16630ec2514cfd31fd93b902281564fbc9861c6da52c76f5a32bcb8dc54e38ed"
+      "sha256": "9726c8f640730b4eb7d5e310493f65ce824c9467b8c6e7def3edf69d5c260b44"
     },
     {
       "path": "site/lectures/05-cuda-introduction/index.html",
-      "sha256": "2f5a030261d6081aa651dbdc88426e9a05c31f904b90e5fe6376f8bcdf41d452"
+      "sha256": "1c4f3e9b449a332c17ffec96efa8c9350cdf2ddbbe991b4f42477512e7fe0c33"
     },
     {
       "path": "site/lectures/06-memory-hierarchy/index.html",
-      "sha256": "2a5b125c1cef86cde38bbcd6be7abd1286185428523c60b1dcd50e0e1ec20f11"
+      "sha256": "feb81d7e72d6ee6ab0ce8dc1b7733bb4f5949bb379875dd16022bd81ff611121"
     },
     {
       "path": "site/lectures/07-parallel-primitives/index.html",
-      "sha256": "4f8f2893fb2ad0dcaa290da624ff25ca5b6e88e0f9c9d8ee659efd6b5af1364b"
+      "sha256": "1df1a91a39deda3b34b3ed1586a6eb7516717b5ac6dece373942531dc295a47a"
     },
     {
       "path": "site/lectures/08-dnns-on-gpus/index.html",
-      "sha256": "2e7c04ff8462889bcaea2f491d6f62a5f8c07a485d9137fdf25e91d7002042a1"
+      "sha256": "0ea3740d4a6ca2ba74cc93d8dd7a6603061123b3e427ddc1b559a9357687a6ea"
     },
     {
       "path": "site/lectures/09-modern-architecture/index.html",
-      "sha256": "31d2413edc66e68d5715f5066a81045928401b59a5711c688fe5a4dab5676a32"
+      "sha256": "4a437927cfe832b05f5303f3f3855db715daedb19ec309476dac97ec9a658f5b"
     },
     {
       "path": "site/lectures/10-flash-attention/index.html",
-      "sha256": "85943a551811929a4af705fd24b2784f02b3736d191ee7c17107f12b3a375b50"
+      "sha256": "d814821ba8d37a9472f1bffd7d5e643514548eadc63fa50718998ded34f02fbb"
     },
     {
       "path": "site/lectures/11-gaussian-splatting/index.html",
-      "sha256": "9e67693c41ad31669788cdee3a9ea46d227d49f4815c63e9d7823d2b250ff72a"
+      "sha256": "5ab46398ba3892eac002ab73251db489e7fd8fcb23ee4b38784bbaed9d53e3a6"
     },
     {
       "path": "site/materials/cuda/05_device_query.cu",
